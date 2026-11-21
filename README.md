@@ -13,7 +13,7 @@ Plain HTML/CSS site hosted on Netlify. No build step: Netlify serves this folder
 
 The design comes from the Mensch Group design concept (`mensch-group (1).artifact`,
 kept out of Git by `.gitignore`). Brand colors are in the `:root` blocks of
-`css/styles.css`; the logo is `images/mensch-wordmark.png`.
+`css/styles.css`; the logo is `images/mensch-logo.png`.
 
 When you change `css/styles.css` or `js/main.js`, bump the `?v=` number where the
 pages link to them so browsers load the new copy.
@@ -22,13 +22,9 @@ pages link to them so browsers load the new copy.
 
 Search the project for these and swap in the real details:
 
-- `(555) 555-5555` / `+15555555555` — phone number
-- `hello@example.com` — email
-- `City, State` — office location (also `"City"` / `"State"` in the business info block in `index.html`)
 - `0000000` — National Producer Number (NPN), in the footer
 - `https://www.example.com` — real domain. It appears in every page's `<head>` (canonical and share tags), the business info in `index.html`, `sitemap.xml`, and `robots.txt`. One find-and-replace across the project covers it.
-- `[date]` — privacy policy date
-- Logo: swap `images/mensch-wordmark.png` for a higher-resolution or SVG version from the brand book when it's ready
+- Logo: swap `images/mensch-logo.png` for a higher-resolution or SVG version from the brand book when it's ready
 
 ## Quote form
 
