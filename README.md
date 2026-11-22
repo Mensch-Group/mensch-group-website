@@ -18,13 +18,9 @@ kept out of Git by `.gitignore`). Brand colors are in the `:root` blocks of
 When you change `css/styles.css` or `js/main.js`, bump the `?v=` number where the
 pages link to them so browsers load the new copy.
 
-## Placeholders to replace before launch
+## Still to do
 
-Search the project for these and swap in the real details:
-
-- `0000000` — National Producer Number (NPN), in the footer
-- `https://www.example.com` — real domain. It appears in every page's `<head>` (canonical and share tags), the business info in `index.html`, `sitemap.xml`, and `robots.txt`. One find-and-replace across the project covers it.
-- Logo: swap `images/mensch-logo.png` for a higher-resolution or SVG version from the brand book when it's ready
+- Logo: swap `images/mensch-logo.png` for a higher-resolution or SVG version from the brand book (in navy #212A39) when it's ready
 
 ## Quote form
 
