@@ -44,10 +44,10 @@ Already set up:
 - `InsuranceAgency` business info in `index.html` that Google reads (phone, states served, coverage types)
 - `sitemap.xml` and `robots.txt`. The thanks and 404 pages are hidden from Google.
 
-After launch:
+After launch (the site is live at https://menschgroupwi.com):
 
-1. **Google Search Console** (search.google.com/search-console): add the domain, verify it (Netlify DNS makes this easy), then submit `https://<domain>/sitemap.xml`.
+1. **Google Search Console** (search.google.com/search-console): the domain verification TXT record is already in DNS. In Search Console, open the `menschgroupwi.com` property, go to **Sitemaps** and submit `sitemap.xml`, then use **URL Inspection** on `https://menschgroupwi.com/` and click **Request indexing**. A new site usually shows up within a few days to two weeks.
 2. **Google Business Profile** (business.google.com): this has the biggest effect on showing up in "insurance agent near me" searches and on Maps. Category: *Insurance agency*. Use the exact same name, phone, and address as the website.
 3. **Reviews**: ask happy clients to leave a Google review. Reviews strongly affect local rankings.
 4. **Listings**: use the same name, address, and phone on Yelp, Facebook, LinkedIn, the BBB, and each carrier's "find an agent" page.
-5. **Share image** (optional): add a 1200×630 `og-image.png` so links shared by text or on Facebook show a picture, then add `<meta property="og:image" content="https://<domain>/og-image.png">` to each page.
+5. **Share image** (optional): add a 1200×630 `og-image.png` so links shared by text or on Facebook show a picture, then add `<meta property="og:image" content="https://menschgroupwi.com/og-image.png">` to each page.
