@@ -2,6 +2,11 @@
 
 Plain HTML/CSS site hosted on Netlify. No build step: Netlify serves this folder as-is.
 
+Code lives at https://github.com/Mensch-Group/mensch-group-website (public, owned by the
+Mensch-Group GitHub organization). Every push to `main` deploys automatically on Netlify.
+The repo is public because Netlify's free plan can't deploy private organization repos;
+everything in it is already visible on the live site, so never commit passwords or keys.
+
 ## Pages
 
 | File | Page |
