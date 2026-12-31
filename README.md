@@ -33,6 +33,11 @@ The inquiry form on `index.html` uses Netlify Forms. Submissions appear in Netli
 **Forms → quote**. Turn on email notifications in Netlify's form settings so new
 leads go straight to the agency inbox.
 
+## Client reviews
+
+The "What clients say" cards in `index.html` are added by hand from Google. To add one, copy
+a review `<article>` and keep the client's exact wording (use "…" where text is cut).
+
 ## Run locally
 
 ```bash
